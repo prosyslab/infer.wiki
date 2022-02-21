@@ -5,7 +5,7 @@ Ocaml 디버거를 Vscode와 연동하여 infer 실행에 붙이고자 할 때 �
 \* 굳이 Ocaml 디버거를 사용하지 않아도 infer는 디버깅을 위한 여러 도구를 제공한다. infer debug 및 infer analyze/run --debug 참조.
 
 ### Prerequisites 
-- ocamlearlybird (opam install ocamlearlybird, https://github.com/hackwaly/ocamlearlybird)
+- ocamlearlybird (opam install ocamlearlybird 및 vscode에서 ocamlearlybird extension 설치, https://github.com/hackwaly/ocamlearlybird)
 
 ### Steps
 ocamlearlybird는 vscode와 Ocaml 디버거를 연동시켜 bp박기, 변수 보기 등을 할 수 있게 해 주지만, .bc파일에 대해서만 작동한다. infer의 기본 빌드는 .bc파일을 생성하지 않으므로 .bc파일을 생성하도록 수정할 필요가 있다.
